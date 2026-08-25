@@ -1,0 +1,268 @@
+.hero{
+    height: 600px;
+    width: 100%;
+  background-image: url(img/img1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.content{
+    text-align: center;
+    color: white;
+    padding-top: 90px;
+    font-size: 30px;
+}
+.content h1{
+    margin: 0;
+    line-height: 1.05;
+}
+.content span{
+    color: #FF7A18 ;
+    
+}
+.content p{
+    font-size: 20px;
+  margin-top: 18px;
+  line-height: 1.4;
+}
+#btn{
+    color: white;
+    background-color: #FF7A18 ;
+    border-radius: 25px;
+    font-size: 12px;
+    border: 1px solid #FF7A18;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-right: 10px;
+}
+#btn2{
+     color: white;
+    background-color: transparent;
+    border-radius: 25px;
+    font-size: 12px;
+    border: 1px solid white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-right: 10px;
+}
+.popularmenue{
+    background-color:#f5f5f7;
+    height: 750px;
+}
+.popularmenue h1{
+    text-align: center;
+    color: black;
+    font-size: 40px;
+padding-top: 40px;
+margin: 0;
+
+}
+.popularmenue span{
+    color: #FF7A18;
+}
+.txt{
+    text-align: center;
+    color: #666666;
+  padding-bottom: 50px;
+  font-size: 15px;
+  font-weight: bold;
+    
+}
+.txt span{
+    color: #666666;
+    font-weight: bold;
+    font-size: 15px;
+}
+.card{
+    display: flex;
+    justify-content: space-evenly;
+    
+   
+}
+.txt1{
+    background-color: white;
+    border-radius: 30px;
+    border:2px solid  white;
+text-align: center;
+   overflow: hidden;
+   padding-bottom: 30px;
+}
+
+.txt1 h3{
+    color: black;
+    font-size: 25px;
+    font-weight: bolder;
+  
+}
+.txt1 p{
+    color: #666666;
+    font-size:15px ;
+    font-weight: bold;
+    
+}
+#btn3{
+    color: white;
+    background-color: #FF7A18 ;
+    border-radius: 25px;
+    font-size: 12px;
+    border: 1px solid #FF7A18;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: 150px;
+}
+.cardbottom{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+}
+.rating{
+    color: #FF7A18;
+    font-size: 20px;
+}  
+.cardbottom button{
+    color: white;
+    background-color: #FF7A18;
+    border: 1px solid  #FF7A18;
+    border-radius: 20px;
+    padding: 10px 15px;
+}
+.ourstory{
+    background-color: white;
+    height: 400px;
+}
+.ourstory h1{
+    color: black;
+    font-size: 24px;
+    padding-top: 30px;
+  padding-left: 40px;
+  font-weight: 700;
+}
+.ourstory span{
+    color: #FF7A18;
+    font-size: 24px;
+    padding-top: 30px;
+    padding-left: 40x;
+    font-weight: 700;
+}
+.ourstory p{
+    color: #666666;
+    padding-left:40px ;
+    font-size:15px;
+}
+.story-stats {
+    display: flex;
+    gap: 55px;
+    margin-top: 30px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat i {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    background-color: #fff0df;
+    color: #ff7200;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.stat h3 {
+    margin: 10px 0 3px;
+    font-size: 16px;
+}
+
+.stat p {
+    margin: 0;
+    font-size: 12px;
+    color: #777;
+}
+
+
+   .storyimg {
+    margin-left: auto;
+    display: block;
+    object-fit: cover;
+    margin-right: 70px;
+    border-radius: 30px;
+   margin-top: -290px;
+   }
+.footer{
+    background-color:#111826;
+    height: 500px;
+}
+.footer h1{
+    color: white;
+    text-align: center;
+    padding-top: 40px;
+    font-size: 40px;
+    font-weight: 900;
+margin: 0;
+
+}
+.footer span{
+    color: #FF7A18;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 900;
+}
+.footer p{
+    color: #666666;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+   padding-bottom: 20px;
+   margin: 0;
+}
+.box{
+    display: flex;
+    justify-content: space-evenly;
+}
+.box1{
+    width: 350px;
+    height: 200px;
+    background-color: #202938;
+    border: 1px solid #202938;
+    border-radius: 17px;
+}
+.box1 h2{
+    text-align: center;
+    color: white;
+    padding-top: 50px;
+
+}
+.box1 p{
+    color:#FF7A18;
+    
+
+}
+.box1 span{
+    color: #FF7A18;
+    font-size: 15px;
+}
+.btn4{
+    background-color: #FF7A18;
+    color: white;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-top: 50px;
+    text-align: center;
+    margin-left: 600px;
+    border: 1px solid #FF7A18;
+    border-radius: 25px;
+    font-size: 13px;
+  
+}
